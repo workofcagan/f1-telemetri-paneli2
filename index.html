@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensör Test Paneli</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="apple-touch-icon" href="icon.png">
+
+
+</head>
+<body>
+
+    <h1> Sensör Testi </h1>
+
+    <p id="bilgiEkrani"> Sistem kapalı, başlatmak için butona basın. </p>
+
+  
+
+    <div id="butonKutusu">
+        <button id="baslatBtn" onclick="sistemiBaslat()"> Sistemi Başlat </button>
+        <button id="durdurBtn" onclick="sistemiDurdur()"> Sistemi Durdur </button>
+        <button id="sogutBtn" onclick="MotoruSogut()"> Motoru Sogut </button>
+        <div class="dash-panel telemetry-group">
+  <h3>MOTOR ISISI (°C)</h3>
+  <div id="grafikEkseni">
+    <div id="sicaklikCubugu"></div>
+    <div class="axis-markers">
+      <span>120</span>
+      <span>110</span>
+      <span class="warning">105 (Alarm)</span>
+      <span>90</span>
+      <span>80</span>
+    </div>
+  </div>
+  <div id="digitDisplay">0°C</div>
+</div>
+    </div>
+     <div id="zamanEkrani">Geçen Süre: 0 saniye</div> 
+    <div id="alarmsesi">Sesli uyari aktif</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

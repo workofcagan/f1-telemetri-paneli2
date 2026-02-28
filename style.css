@@ -1,0 +1,164 @@
+body {
+    background-color: black;}
+
+
+h1 {
+    color: red;
+    text-align: center;}
+
+
+#bilgiEkrani {
+    color: lime;
+    text-align: center;}
+
+
+#butonKutusu {
+    text-align: center;}
+
+
+#baslatBtn {
+    background-color: #ff4500;
+    color: white;
+    padding: 15px 32px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-right: 30px; /* Yanındaki butonla arasına boşluk koyar */
+}
+
+
+#durdurBtn {
+    background-color: #555555;
+    color: white;
+    padding: 15px 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;}
+
+
+ #sogutBtn {
+    background-color: rgb(10, 10, 99) ;
+    color: rgb(249, 249, 249);
+    padding: 15px 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* Ana Panel Tasarımı */
+.dash-panel {
+    background-color: #1a1a1a;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    width: 220px;
+    margin: 20px auto;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+/* Sıcaklık Kabı (Gri Alan) */
+#grafikEkseni {
+    width: 60px;
+    height: 300px;
+    background-color: #262626; /* Boş kısmın rengi */
+    margin: 0 auto;
+    position: relative; /* İÇİNDEKİ ÇUBUĞU BUNA GÖRE HİZALAYACAĞIZ */
+    border-radius: 8px;
+    border: 1px solid #444;
+    overflow: hidden;
+}
+
+/* YÜKSELEN SICAKLIK ÇUBUĞU */
+#sicaklikCubugu {
+    width: 100%;
+    background: linear-gradient(to top, #8b0000, #ff0000); /* Kırmızı geçişli */
+    position: absolute; /* ÖZGÜRCE HAREKET ETSİN */
+    bottom: 0; /* İŞTE BURASI! Çubuğu aşağıya sabitliyoruz */
+    left: 0;
+    height: 0%; /* JS burayı %0'dan %100'e kadar artıracak */
+    transition: height 0.4s ease-out; /* Yumuşak yükselme efekti */
+}
+
+/* Yan Taraftaki İşaretçiler */
+.axis-markers {
+    position: absolute;
+    right: -70px; /* Çubuğun sağ tarafına alıyoruz */
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #888;
+}
+
+.warning { color: #ff3b30; font-weight: bold; }
+
+/* Dijital Derece Göstergesi */
+#digitDisplay {
+    margin-top: 15px;
+    font-size: 1.8rem;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    color: #ff3b30;
+}
+
+/* Dijital Gösterge */
+#digitDisplay {
+    margin-top: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff0000;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+}
+ 
+#zamanEkrani {
+    /* Derin lacivert ve siyah arası şık bir geçiş */
+    background: linear-gradient(145deg, #0a0a63, #000000); 
+    
+    /* Neon yeşili dijital yazı tipi rengi */
+    color: #00ff41; 
+    
+    /* Modern, yumuşatılmış köşeler */
+    border-radius: 12px; 
+    
+    /* İç boşluk ve yerleşim */
+    padding: 15px 32px;
+    display: inline-block;
+    margin: 10px 0;
+    
+    /* Dijital saat hissi için monospace yazı tipi */
+    font-family: 'Courier New', Courier, monospace; 
+    font-size: 1.1rem;
+    font-weight: bold;
+    
+    /* Hafif dış ışıma (Glow) efekti */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6), inset 0 0 5px rgba(0, 255, 65, 0.2);
+    
+    /* Hafif beyaz bir kenarlık (Cam efekti için) */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    
+    /* Yazılar arası boşluk ve şıklık */
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+/* Mouse ile üzerine gelince küçük bir parlama efekti */
+#zamanEkrani:hover {
+    box-shadow: 0 6px 20px rgba(0, 255, 65, 0.3);
+    transform: translateY(-2px);
+}
+
+
+
+
+
+    
+
+
+
